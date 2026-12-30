@@ -1,0 +1,15 @@
+# evoprotac
+
+Building an evolutionary PROTAC peptide generator for ternary complex composed of E3 Ligase, PROTAC and Target. 
+
+## Approach
+
+random PROTAC sequence generated → structure predicted → scored using desired method (interface distance, plddt, pDockQ, etc) → sequence evolved -> score again -> compare scores, keep better scoring sequence -> repeat
+
+## Current
+
+Currently testing different scoring functions to evaluate ternary complex. 
+
+
+## Credit
+Built in the Thiede Lab at Cornell. Uses Boltz-2 (https://github.com/jwohlwend/boltz).
